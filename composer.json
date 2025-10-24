@@ -1,0 +1,20 @@
+{
+    "name": "wifi-billing-php/wifi-billing-php",
+    "description": "A simple Wi-Fi billing platform in plain PHP.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Jules"
+        }
+    ],
+    "require": {
+        "guzzlehttp/guzzle": "^7.0",
+        "ramsey/uuid": "^4.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
