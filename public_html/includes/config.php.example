@@ -1,0 +1,9 @@
+<?php
+// Database configuration
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'wifi_billing_php');
+define('DB_USER', 'wifi_user');
+define('DB_PASS', 'wifi_password');
+
+// API Key for manual_mark_paid.php
+define('MANUAL_API_KEY', '081ea77e0adcb578971ae5927b0ce18ecfa6a5bef2c7d2dac911246fad56c901');
